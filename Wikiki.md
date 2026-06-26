@@ -1,0 +1,1 @@
+This wiki have all my works written on latex
